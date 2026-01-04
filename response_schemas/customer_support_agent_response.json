@@ -1,0 +1,24 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695a1df2457887dd859f9e71",
+  "agent_purpose": "Chat response with agent answer",
+  "description": "Customer support agent that searches website knowledge base and provides contextual answers",
+  "response_schema": {
+    "status": "string",
+    "answer": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "status": "success",
+    "answer": "I'm sorry, but I couldn't find specific information regarding the return policy. If you need details on product returns, I recommend reaching out to our support team for assistance or visiting the official returns section on our website.",
+    "metadata": {}
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "answer": "I'm sorry, but I couldn't find specific information regarding the return policy. If you need details on product returns, I recommend reaching out to our support team for assistance or visiting the official returns section on our website.",
+    "metadata": {}
+  },
+  "test_timestamp": "2026-01-04T08:02:34.515689",
+  "test_passed": false
+}

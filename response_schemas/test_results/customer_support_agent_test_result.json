@@ -1,0 +1,17 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695a1df2457887dd859f9e71",
+  "test_message": "What is your return policy?",
+  "expected_purpose": "Chat response with agent answer",
+  "timestamp": "2026-01-04T08:02:34.513766",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'result' field"
+  ],
+  "actual_response": {
+    "status": "success",
+    "answer": "I'm sorry, but I couldn't find specific information regarding the return policy. If you need details on product returns, I recommend reaching out to our support team for assistance or visiting the official returns section on our website.",
+    "metadata": {}
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"answer\": \"I'm sorry, but I couldn't find specific information regarding the return policy. If you need details on product returns, I recommend reaching out to our support team for assistance or visiting the official returns section on our website.\",\n  \"metadata\": {}\n}"
+}
